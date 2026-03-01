@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<!-- How to Initialize Value in Spring -->
+
+	<!-- multiple student details -->
+
+	<bean id="s1" class="com.piyuandjava.Student">
+
+		<property name="Id" value="10"></property>
+
+		<property name="Name" value="Ram"></property>
+
+		<property name="Address" value="RamNagar"></property>
+
+		<property name="Subject">
+
+			<array>
+
+				<value>java </value>
+				<value>c++</value>
+				<value>python</value>
+				<value>c</value>
+				<value>c#</value>
+
+			</array>
+
+		</property>
+
+
+	</bean>
+
+
+	<bean id="s2" class="com.piyuandjava.Student">
+
+		<property name="Id" value="13"></property>
+
+		<property name="Name" value="Hanumanji"></property>
+
+		<property name="Address" value="Nagpur"></property>
+		
+		<property name="Subject">
+
+			<array>
+
+				<value>java </value>
+				<value>c++</value>
+				<value>python</value>
+				<value>c</value>
+				<value>c#</value>
+
+			</array>
+
+		</property>
+
+
+	</bean>
+
+
+	<bean id="s3" class="com.piyuandjava.Student">
+
+		<property name="Id" value="14"></property>
+
+		<property name="Name" value="SaiBaba"></property>
+
+		<property name="Address" value="shirdi"></property>
+		
+		<property name="Subject">
+
+			<array>
+
+				<value>java </value>
+				<value>c++</value>
+				<value>python</value>
+				<value>c</value>
+				<value>c#</value>
+
+			</array>
+
+		</property>
+
+
+	</bean>
+
+
+
+
+</beans>
